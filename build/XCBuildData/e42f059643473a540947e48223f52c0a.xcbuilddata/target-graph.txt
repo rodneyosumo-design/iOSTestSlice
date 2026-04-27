@@ -1,0 +1,6 @@
+Target dependency graph (4 targets)
+Target 'UnrealGame' in project 'UnrealGame (IOS)' (no dependencies)
+Target 'GameAnimationSample_Index' in project 'GameAnimationSample (IOS)' (no dependencies)
+Target 'GameAnimationSample' in project 'GameAnimationSample (IOS)'
+➜ Explicit dependency on target 'GameAnimationSample_Build' in project 'GameAnimationSample (IOS)'
+Target 'GameAnimationSample_Build' in project 'GameAnimationSample (IOS)' (no dependencies)

@@ -1,0 +1,445 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 48;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		608C2893CE260E6140716839 /* MyClass.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 30EBFA571182E6B8BA765205 /* MyClass.cpp */; settings = {COMPILER_FLAGS = "@/Users/dev/Documents/Unreal Projects/GameAnimationSample/Intermediate/ProjectFiles/ResponseFiles/IOS/GameAnimationSample1.response"; }; };
+		736911C727A2AB7B713BC4FC /* LaunchScreen.storyboardc in Resources */ = {isa = PBXBuildFile; fileRef = 5A356BE1D3AFCAA790CBDE9C /* LaunchScreen.storyboardc */; };
+		A6AE84AE5A5A35741CB2ED02 /* LaunchScreenIOS.png in Resources */ = {isa = PBXBuildFile; fileRef = A0B3726A165E4EA88A7483C7 /* LaunchScreenIOS.png */; };
+		B181604D9491164A2E27EA53 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A5E9AA69FC1CE58C22BEE70D /* Assets.xcassets */; };
+		DC51A47B4311F05E01141CA5 /* GameAnimationSample.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 1ADCCB1784A7DB7B577B1132 /* GameAnimationSample.cpp */; settings = {COMPILER_FLAGS = "@/Users/dev/Documents/Unreal Projects/GameAnimationSample/Intermediate/ProjectFiles/ResponseFiles/IOS/GameAnimationSample1.response"; }; };
+		E88C3D37666BCCF5C3800FF1 /* UEMetadata in Resources */ = {isa = PBXBuildFile; fileRef = 81DAE96E51D196EC83383FFD /* UEMetadata */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		DA8DD00986FDAA8C2BF5A07E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0D31FCB3EE550FC0A537CE9C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DD4138A6446048857D68AA61;
+			remoteInfo = GameAnimationSample_Build;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00D0CB1F49643565621FE0F8 /* GameAnimationSample_Development.xcconfig */ = {isa = PBXFileReference; explicitFileType = test.xcconfig; lastKnownFileType = text.xcconfig; name = GameAnimationSample_Development.xcconfig; path = XcconfigsIOS/GameAnimationSample_Development.xcconfig; sourceTree = "<group>"; };
+		07CD09E84C53B2B0707A6D73 /* DefaultEditor.ini */ = {isa = PBXFileReference; explicitFileType = file.txt; lastKnownFileType = text; name = DefaultEditor.ini; path = ../../Config/DefaultEditor.ini; sourceTree = SOURCE_ROOT; };
+		0DE1D0701ACC3D159A5B33EF /* GameAnimationSample_Shipping.xcconfig */ = {isa = PBXFileReference; explicitFileType = test.xcconfig; lastKnownFileType = text.xcconfig; name = GameAnimationSample_Shipping.xcconfig; path = XcconfigsIOS/GameAnimationSample_Shipping.xcconfig; sourceTree = "<group>"; };
+		10E83AA84486703ACAE09C7B /* Info-Editor.Template.plist */ = {isa = PBXFileReference; explicitFileType = text.plist; name = "Info-Editor.Template.plist"; path = "../../../../../../Shared/Epic Games/UE_5.7/Engine/Intermediate/Build/Mac/Resources/Info-Editor.Template.plist"; sourceTree = "<group>"; };
+		1ADCCB1784A7DB7B577B1132 /* GameAnimationSample.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.objcpp; name = GameAnimationSample.cpp; path = ../../Source/GameAnimationSample/GameAnimationSample.cpp; sourceTree = SOURCE_ROOT; };
+		30EBFA571182E6B8BA765205 /* MyClass.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.objcpp; name = MyClass.cpp; path = ../../Source/GameAnimationSample/MyClass.cpp; sourceTree = SOURCE_ROOT; };
+		4155736F9420E1CFCD069077 /* GameAnimationSample_DebugGame.xcconfig */ = {isa = PBXFileReference; explicitFileType = test.xcconfig; lastKnownFileType = text.xcconfig; name = GameAnimationSample_DebugGame.xcconfig; path = XcconfigsIOS/GameAnimationSample_DebugGame.xcconfig; sourceTree = "<group>"; };
+		4E6FC01DBECF6EAFE3EBE34A /* DefaultDeviceProfiles.ini */ = {isa = PBXFileReference; explicitFileType = file.txt; lastKnownFileType = text; name = DefaultDeviceProfiles.ini; path = ../../Config/DefaultDeviceProfiles.ini; sourceTree = SOURCE_ROOT; };
+		50FE908F800A91029FA6CB30 /* Info.Template.plist */ = {isa = PBXFileReference; explicitFileType = text.plist; name = Info.Template.plist; path = ../../Build/IOS/UBTGenerated/Info.Template.plist; sourceTree = "<group>"; };
+		52F80E7101C8D771EA31FD7F /* Info.Template.plist */ = {isa = PBXFileReference; explicitFileType = text.plist; name = Info.Template.plist; path = ../../Build/Mac/Resources/Info.Template.plist; sourceTree = "<group>"; };
+		5873D72E80F5FC38B15BAE4B /* DefaultGame.ini */ = {isa = PBXFileReference; explicitFileType = file.txt; lastKnownFileType = text; name = DefaultGame.ini; path = ../../Config/DefaultGame.ini; sourceTree = SOURCE_ROOT; };
+		5A356BE1D3AFCAA790CBDE9C /* LaunchScreen.storyboardc */ = {isa = PBXFileReference; explicitFileType = wrapper.storyboardc; name = LaunchScreen.storyboardc; path = "/Users/Shared/Epic Games/UE_5.7/Engine/Build/IOS/Resources/Interface/LaunchScreen.storyboardc"; sourceTree = "<absolute>"; };
+		6BB943E2C40AE476452D4EE3 /* DefaultInput.ini */ = {isa = PBXFileReference; explicitFileType = file.txt; lastKnownFileType = text; name = DefaultInput.ini; path = ../../Config/DefaultInput.ini; sourceTree = SOURCE_ROOT; };
+		712B3ABF092BA4AD3BAAA165 /* GameAnimationSample.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; name = GameAnimationSample.h; path = ../../Source/GameAnimationSample/GameAnimationSample.h; sourceTree = SOURCE_ROOT; };
+		7451D3F36FE827DF64027CFE /* DefaultGameplayTags.ini */ = {isa = PBXFileReference; explicitFileType = file.txt; lastKnownFileType = text; name = DefaultGameplayTags.ini; path = ../../Config/DefaultGameplayTags.ini; sourceTree = SOURCE_ROOT; };
+		81DAE96E51D196EC83383FFD /* UEMetadata */ = {isa = PBXFileReference; explicitFileType = file.txt; lastKnownFileType = folder; name = UEMetadata; path = "/Users/Shared/Epic Games/UE_5.7/Engine/Build/IOS/Resources/UEMetadata"; sourceTree = "<absolute>"; };
+		8F5CA3FEB26D4D6284EBA928 /* GameAnimationSample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = GameAnimationSample.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9A930F0704CC4A75957E2102 /* Sandbox.Server.entitlements */ = {isa = PBXFileReference; explicitFileType = text.plist; name = Sandbox.Server.entitlements; path = ../../Build/Mac/Resources/Sandbox.Server.entitlements; sourceTree = "<group>"; };
+		9F80B0825E4DC9EA3008563E /* GameAnimationSample.Build.cs */ = {isa = PBXFileReference; explicitFileType = file.txt; lastKnownFileType = text; name = GameAnimationSample.Build.cs; path = ../../Source/GameAnimationSample/GameAnimationSample.Build.cs; sourceTree = SOURCE_ROOT; };
+		A0B3726A165E4EA88A7483C7 /* LaunchScreenIOS.png */ = {isa = PBXFileReference; explicitFileType = image.png; name = LaunchScreenIOS.png; path = "/Users/Shared/Epic Games/UE_5.7/Engine/Build/IOS/Resources/Graphics/LaunchScreenIOS.png"; sourceTree = "<absolute>"; };
+		A5E9AA69FC1CE58C22BEE70D /* Assets.xcassets */ = {isa = PBXFileReference; explicitFileType = folder.assetcatalog; name = Assets.xcassets; path = "/Users/Shared/Epic Games/UE_5.7/Engine/Build/IOS/Resources/Assets.xcassets"; sourceTree = "<absolute>"; };
+		C0E3218B85A50F004308C00C /* GameAnimationSample.xcconfig */ = {isa = PBXFileReference; explicitFileType = test.xcconfig; lastKnownFileType = text.xcconfig; name = GameAnimationSample.xcconfig; path = XcconfigsIOS/GameAnimationSample.xcconfig; sourceTree = "<group>"; };
+		C57E981433CA335C0F95A42C /* MyClass.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; name = MyClass.h; path = ../../Source/GameAnimationSample/MyClass.h; sourceTree = SOURCE_ROOT; };
+		CEDBC2E8B849B360A801E011 /* DefaultEngine.ini */ = {isa = PBXFileReference; explicitFileType = file.txt; lastKnownFileType = text; name = DefaultEngine.ini; path = ../../Config/DefaultEngine.ini; sourceTree = SOURCE_ROOT; };
+		CF746C0FF4BEC24D1E04EB4B /* GameAnimationSample.Target.cs */ = {isa = PBXFileReference; explicitFileType = file.txt; lastKnownFileType = text; name = GameAnimationSample.Target.cs; path = ../../Source/GameAnimationSample.Target.cs; sourceTree = SOURCE_ROOT; };
+		E1437A731875BB9FD50A244B /* GameAnimationSample_Index.xcconfig */ = {isa = PBXFileReference; explicitFileType = test.xcconfig; lastKnownFileType = text.xcconfig; name = GameAnimationSample_Index.xcconfig; path = XcconfigsIOS/GameAnimationSample_Index.xcconfig; sourceTree = "<group>"; };
+		E60406A3EF4238DE7A6CECA2 /* DefaultNetworkPrediction.ini */ = {isa = PBXFileReference; explicitFileType = file.txt; lastKnownFileType = text; name = DefaultNetworkPrediction.ini; path = ../../Config/DefaultNetworkPrediction.ini; sourceTree = SOURCE_ROOT; };
+		F519DBC82B7C343B37F88500 /* GameAnimationSample.uproject */ = {isa = PBXFileReference; explicitFileType = file.txt; lastKnownFileType = text; name = GameAnimationSample.uproject; path = ../../GameAnimationSample.uproject; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		16C30C567CD0A49A8149237B /* Xcconfigs */ = {
+			isa = PBXGroup;
+			children = (
+				C0E3218B85A50F004308C00C /* GameAnimationSample.xcconfig */,
+				4155736F9420E1CFCD069077 /* GameAnimationSample_DebugGame.xcconfig */,
+				00D0CB1F49643565621FE0F8 /* GameAnimationSample_Development.xcconfig */,
+				0DE1D0701ACC3D159A5B33EF /* GameAnimationSample_Shipping.xcconfig */,
+				E1437A731875BB9FD50A244B /* GameAnimationSample_Index.xcconfig */,
+			);
+			name = Xcconfigs;
+			sourceTree = "<group>";
+		};
+		1E3E075FF75A5674ECC9F748 = {
+			isa = PBXGroup;
+			children = (
+				35B87754EECCFA573B6D85B8 /* Config */,
+				D503F4F5B8BD4952EBCAC2C0 /* Source */,
+				F519DBC82B7C343B37F88500 /* GameAnimationSample.uproject */,
+				AB7303F58AB54807CFF7A271 /* Products */,
+				6A9C85CDDC104300FF99452F /* Resources */,
+				16C30C567CD0A49A8149237B /* Xcconfigs */,
+				45B43571AA3A5F92EAB92BF9 /* Metadata */,
+			);
+			sourceTree = "<group>";
+		};
+		3121BAEBA55091F66FA7789C /* GameAnimationSample */ = {
+			isa = PBXGroup;
+			children = (
+				9F80B0825E4DC9EA3008563E /* GameAnimationSample.Build.cs */,
+				1ADCCB1784A7DB7B577B1132 /* GameAnimationSample.cpp */,
+				712B3ABF092BA4AD3BAAA165 /* GameAnimationSample.h */,
+				30EBFA571182E6B8BA765205 /* MyClass.cpp */,
+				C57E981433CA335C0F95A42C /* MyClass.h */,
+			);
+			name = GameAnimationSample;
+			path = "/Users/dev/Documents/Unreal Projects/GameAnimationSample/Source/GameAnimationSample";
+			sourceTree = "<absolute>";
+		};
+		35B87754EECCFA573B6D85B8 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				4E6FC01DBECF6EAFE3EBE34A /* DefaultDeviceProfiles.ini */,
+				07CD09E84C53B2B0707A6D73 /* DefaultEditor.ini */,
+				CEDBC2E8B849B360A801E011 /* DefaultEngine.ini */,
+				5873D72E80F5FC38B15BAE4B /* DefaultGame.ini */,
+				7451D3F36FE827DF64027CFE /* DefaultGameplayTags.ini */,
+				6BB943E2C40AE476452D4EE3 /* DefaultInput.ini */,
+				E60406A3EF4238DE7A6CECA2 /* DefaultNetworkPrediction.ini */,
+			);
+			name = Config;
+			path = "/Users/dev/Documents/Unreal Projects/GameAnimationSample/Config";
+			sourceTree = "<absolute>";
+		};
+		45B43571AA3A5F92EAB92BF9 /* Metadata */ = {
+			isa = PBXGroup;
+			children = (
+				10E83AA84486703ACAE09C7B /* Info-Editor.Template.plist */,
+				52F80E7101C8D771EA31FD7F /* Info.Template.plist */,
+				50FE908F800A91029FA6CB30 /* Info.Template.plist */,
+				9A930F0704CC4A75957E2102 /* Sandbox.Server.entitlements */,
+			);
+			name = Metadata;
+			sourceTree = "<group>";
+		};
+		6A9C85CDDC104300FF99452F /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A5E9AA69FC1CE58C22BEE70D /* Assets.xcassets */,
+				5A356BE1D3AFCAA790CBDE9C /* LaunchScreen.storyboardc */,
+				A0B3726A165E4EA88A7483C7 /* LaunchScreenIOS.png */,
+				81DAE96E51D196EC83383FFD /* UEMetadata */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		AB7303F58AB54807CFF7A271 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8F5CA3FEB26D4D6284EBA928 /* GameAnimationSample.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D503F4F5B8BD4952EBCAC2C0 /* Source */ = {
+			isa = PBXGroup;
+			children = (
+				3121BAEBA55091F66FA7789C /* GameAnimationSample */,
+				CF746C0FF4BEC24D1E04EB4B /* GameAnimationSample.Target.cs */,
+			);
+			name = Source;
+			path = "/Users/dev/Documents/Unreal Projects/GameAnimationSample/Source";
+			sourceTree = "<absolute>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXLegacyTarget section */
+		DD4138A6446048857D68AA61 /* GameAnimationSample_Build */ = {
+			isa = PBXLegacyTarget;
+			buildArgumentsString = "$(ACTION) GameAnimationSample $(PLATFORM_NAME) $(CONFIGURATION) \"/Users/dev/Documents/Unreal Projects/GameAnimationSample/GameAnimationSample.uproject\"";
+			buildConfigurationList = C3A2512A10A1395EBFED2E97 /* Build configuration list for PBXLegacyTarget "GameAnimationSample_Build" */;
+			buildPhases = (
+			);
+			buildToolPath = "/Users/Shared/Epic Games/UE_5.7/Engine/Build/BatchFiles/Mac/XcodeBuild.sh";
+			buildWorkingDirectory = "/Users/Shared/Epic Games/UE_5.7";
+			dependencies = (
+			);
+			name = GameAnimationSample_Build;
+			passBuildSettingsInEnvironment = 1;
+			productName = GameAnimationSample_Build;
+			productType = "com.apple.product-type.library.static";
+		};
+/* End PBXLegacyTarget section */
+
+/* Begin PBXNativeTarget section */
+		01ECC4E07CBE8087F62ADA53 /* GameAnimationSample_Index */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E2E557F4F63A549B917B9CBA /* Build configuration list for PBXNativeTarget "GameAnimationSample_Index" */;
+			buildPhases = (
+				4BBC38ED5A89FDC4C83D5302 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GameAnimationSample_Index;
+			productName = GameAnimationSample_Index;
+			productType = "com.apple.product-type.library.static";
+		};
+		EED52C9CEC7EA30786963041 /* GameAnimationSample */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 162F0F316D40F19D57B366E3 /* Build configuration list for PBXNativeTarget "GameAnimationSample" */;
+			buildPhases = (
+				C6711FB1C97EE3BD1E4725C0 /* Resources */,
+				7A9E4CD73AF6B8B31CF00A0E /* Copy Executable and Staged Data into .app */,
+				D27F2435348A5AE6B023BBF8 /* Generate dsym for archive, and strip */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C99C92E321DE153DD3B46FEF /* PBXTargetDependency */,
+			);
+			name = GameAnimationSample;
+			productName = GameAnimationSample;
+			productReference = 8F5CA3FEB26D4D6284EBA928 /* GameAnimationSample.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0D31FCB3EE550FC0A537CE9C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 2000;
+				ORGANIZATIONNAME = "Epic Games, Inc.";
+				TargetAttributes = {
+					EED52C9CEC7EA30786963041 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 8FF43F4759D257F082E2A7B9 /* Build configuration list for PBXProject "GameAnimationSample (IOS)" */;
+			compatibilityVersion = "Xcode 8.0";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				English,
+				en,
+			);
+			mainGroup = 1E3E075FF75A5674ECC9F748;
+			productRefGroup = AB7303F58AB54807CFF7A271 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EED52C9CEC7EA30786963041 /* GameAnimationSample */,
+				01ECC4E07CBE8087F62ADA53 /* GameAnimationSample_Index */,
+				DD4138A6446048857D68AA61 /* GameAnimationSample_Build */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C6711FB1C97EE3BD1E4725C0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B181604D9491164A2E27EA53 /* Assets.xcassets in Resources */,
+				736911C727A2AB7B713BC4FC /* LaunchScreen.storyboardc in Resources */,
+				A6AE84AE5A5A35741CB2ED02 /* LaunchScreenIOS.png in Resources */,
+				E88C3D37666BCCF5C3800FF1 /* UEMetadata in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		7A9E4CD73AF6B8B31CF00A0E /* Copy Executable and Staged Data into .app */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Copy Executable and Staged Data into .app";
+			outputPaths = (
+				/dev/null,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -eo pipefail\nSRC_EXE=\"${UE_BINARIES_DIR}/${UE_UBT_BINARY_SUBPATH}\"\nDEST_EXE=\"${CONFIGURATION_BUILD_DIR}/${EXECUTABLE_PATH}\"\nDEST_EXE_DIR=`dirname \"${DEST_EXE}\"`\n\necho Copying executable and any standalone dylibs into ${DEST_EXE_DIR} but do not overwrite unless src is newer\nmkdir -p \"${DEST_EXE_DIR}\"\nrsync -au \"${SRC_EXE}\" \"${DEST_EXE}\"\n\n# Skip syncing if desired\nif [[ ${UE_SKIP_STAGEDDATA_SYNC} -eq 1 ]]; then exit 0; fi\n\n# When building engine projects, like UnrealGame, we don't have data to stage unless something has specified UE_OVERRIDE_STAGE_DIR\nif [[ -z ${UE_OVERRIDE_STAGE_DIR} ]]; then \nSTAGED_DIR=\"${UE_PROJECT_DIR}/Saved/StagedBuilds/${UE_TARGET_PLATFORM_NAME}\"\nelse\n  STAGED_DIR=\"${UE_OVERRIDE_STAGE_DIR}\"\nfi\nif [[ -z ${STAGED_DIR} ]]; then exit 0; fi\n# Make sure the staged directory exists and has files in it\nif [[ ! -e \"${STAGED_DIR}\" || ! $(ls -A \"${STAGED_DIR}\") ]]; then \n  echo =========================================================================================\n  echo \"WARNING: To run, you must have a valid staged build directory. The Staged location is:\"\n  echo \"  ${STAGED_DIR}\"\n  echo \"Use the editor's Platforms menu, or run a command like::\"\n  echo \"./RunUAT.sh BuildCookRun -platform=IOS -project=<project> -build -cook -stage -pak\"\n  echo =========================================================================================\n  exit -0 \nfi\nif [[ -e \"${STAGED_DIR}/uecommandline.txt\" ]]; then\n  echo \"Syncing ${STAGED_DIR}/uecommandline.txt to ${CONFIGURATION_BUILD_DIR}/${CONTENTS_FOLDER_PATH}\"\n  cp \"${STAGED_DIR}/uecommandline.txt\" \"${CONFIGURATION_BUILD_DIR}/${CONTENTS_FOLDER_PATH}\"\nfi\n\necho \"Syncing ${STAGED_DIR}/cookeddata to ${CONFIGURATION_BUILD_DIR}/${CONTENTS_FOLDER_PATH}/cookeddata\"\nif [[ -e  \"${STAGED_DIR}/cookeddata\" ]]; then\nrsync -a --delete --exclude=\"/Info.plist\" --exclude=\"/Manifest_*\" --exclude=\"/*.app\" \"${STAGED_DIR}/cookeddata/\" \"${CONFIGURATION_BUILD_DIR}/${CONTENTS_FOLDER_PATH}/cookeddata\"\nelse\n  echo =========================================================================================\n  echo \"WARNING: To run, you must have a valid staged sync source directory. The Staged SyncSource location is:\"\n  echo \"${STAGED_DIR}/cookeddata\"\n  echo \"Use the editor's Platforms menu, or run a command like::\"\n  echo \"./RunUAT.sh BuildCookRun -platform=IOS -project=<project> -build -cook -stage -pak\"\n  echo =========================================================================================\n  exit -0 \nfi";
+		};
+		D27F2435348A5AE6B023BBF8 /* Generate dsym for archive, and strip */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"\"$(CONFIGURATION_BUILD_DIR)/$(EXECUTABLE_PATH)\"",
+			);
+			name = "Generate dsym for archive, and strip";
+			outputPaths = (
+				"\"$(DWARF_DSYM_FOLDER_PATH)/$(DWARF_DSYM_FILE_NAME)\"",
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+			shellPath = /bin/sh;
+			shellScript = "set -e\n\n# Run the wrapper dsym generator\n\"${UE_ENGINE_DIR}/Build/BatchFiles/Mac/GenerateUniversalDSYM.sh\" \"${CONFIGURATION_BUILD_DIR}/${EXECUTABLE_PATH}\" \"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}\"\nstrip -x -S -no_code_signature_warning -D \"${CONFIGURATION_BUILD_DIR}/${EXECUTABLE_PATH}\"\n\n# Remove any unused architectures from dylibs in the .app (param1) that don't match the executable (param2). Also error if a dylib is missing arches\n\"${UE_ENGINE_DIR}/Build/BatchFiles/Mac/ThinApp.sh\" \"${CONFIGURATION_BUILD_DIR}/${CONTENTS_FOLDER_PATH}\" \"${CONFIGURATION_BUILD_DIR}/${EXECUTABLE_PATH}\"";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4BBC38ED5A89FDC4C83D5302 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DC51A47B4311F05E01141CA5 /* GameAnimationSample.cpp in Sources */,
+				608C2893CE260E6140716839 /* MyClass.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C99C92E321DE153DD3B46FEF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DD4138A6446048857D68AA61 /* GameAnimationSample_Build */;
+			targetProxy = DA8DD00986FDAA8C2BF5A07E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0F1D75DC2E4BA1DB660FA98A /* DebugGame */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+			};
+			name = DebugGame;
+		};
+		5D1CF444FA0CD13B6E490204 /* Shipping */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0DE1D0701ACC3D159A5B33EF /* GameAnimationSample_Shipping.xcconfig */;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 8;
+			};
+			name = Shipping;
+		};
+		817BA7D5BD7CB1F82B61E782 /* Development */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 00D0CB1F49643565621FE0F8 /* GameAnimationSample_Development.xcconfig */;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 8;
+			};
+			name = Development;
+		};
+		98E57C40D86F4DA9844C888F /* Development */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ONLY_ACTIVE_ARCH = YES;
+				SUPPORTED_PLATFORMS = "macosx iphonesimulator iphoneos appletvsimulator appletvos xros xrsimulator";
+				"VALID_ARCHS[sdk=macos*]" = "arm64 x86_64";
+			};
+			name = Development;
+		};
+		99E830A03F93AC9D99EBD9BB /* DebugGame */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4155736F9420E1CFCD069077 /* GameAnimationSample_DebugGame.xcconfig */;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 8;
+			};
+			name = DebugGame;
+		};
+		A01337552BA9E8864F0AE344 /* Shipping */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E1437A731875BB9FD50A244B /* GameAnimationSample_Index.xcconfig */;
+			buildSettings = {
+			};
+			name = Shipping;
+		};
+		B1C9C7A6AEAE2B0E5699F1B6 /* Shipping */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ONLY_ACTIVE_ARCH = YES;
+				SUPPORTED_PLATFORMS = "macosx iphonesimulator iphoneos appletvsimulator appletvos xros xrsimulator";
+				"VALID_ARCHS[sdk=macos*]" = "arm64 x86_64";
+			};
+			name = Shipping;
+		};
+		C13DE3EDCA4D5A51736F429A /* Development */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+			};
+			name = Development;
+		};
+		CFAB8235451C3B78B4240170 /* Development */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E1437A731875BB9FD50A244B /* GameAnimationSample_Index.xcconfig */;
+			buildSettings = {
+			};
+			name = Development;
+		};
+		F52A66D12CDD7585AF971FA0 /* DebugGame */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ONLY_ACTIVE_ARCH = YES;
+				SUPPORTED_PLATFORMS = "macosx iphonesimulator iphoneos appletvsimulator appletvos xros xrsimulator";
+				"VALID_ARCHS[sdk=macos*]" = "arm64 x86_64";
+			};
+			name = DebugGame;
+		};
+		FBFA763BF80FF3A04D55640F /* Shipping */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+			};
+			name = Shipping;
+		};
+		FD38DD3D0D8211649743104C /* DebugGame */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E1437A731875BB9FD50A244B /* GameAnimationSample_Index.xcconfig */;
+			buildSettings = {
+			};
+			name = DebugGame;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		162F0F316D40F19D57B366E3 /* Build configuration list for PBXNativeTarget "GameAnimationSample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				99E830A03F93AC9D99EBD9BB /* DebugGame */,
+				817BA7D5BD7CB1F82B61E782 /* Development */,
+				5D1CF444FA0CD13B6E490204 /* Shipping */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Development;
+		};
+		8FF43F4759D257F082E2A7B9 /* Build configuration list for PBXProject "GameAnimationSample (IOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F52A66D12CDD7585AF971FA0 /* DebugGame */,
+				98E57C40D86F4DA9844C888F /* Development */,
+				B1C9C7A6AEAE2B0E5699F1B6 /* Shipping */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Development;
+		};
+		C3A2512A10A1395EBFED2E97 /* Build configuration list for PBXLegacyTarget "GameAnimationSample_Build" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0F1D75DC2E4BA1DB660FA98A /* DebugGame */,
+				C13DE3EDCA4D5A51736F429A /* Development */,
+				FBFA763BF80FF3A04D55640F /* Shipping */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Development;
+		};
+		E2E557F4F63A549B917B9CBA /* Build configuration list for PBXNativeTarget "GameAnimationSample_Index" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FD38DD3D0D8211649743104C /* DebugGame */,
+				CFAB8235451C3B78B4240170 /* Development */,
+				A01337552BA9E8864F0AE344 /* Shipping */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Development;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0D31FCB3EE550FC0A537CE9C /* Project object */;
+}
