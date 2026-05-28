@@ -1,0 +1,33 @@
+# Normalize line endings for text; treat unknown content as auto.
+* text=auto
+
+# ---- Unreal Engine binary assets: never normalize, diff, or merge ----
+*.uasset binary
+*.umap   binary
+*.upk    binary
+*.udk    binary
+
+# ---- Common binary media ----
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.tga  binary
+*.fbx  binary
+*.wav  binary
+*.mp3  binary
+*.ttf  binary
+*.otf  binary
+
+# ---- Source/text files ----
+*.cpp text
+*.h   text
+*.cs  text
+*.ini text
+*.uproject text
+
+# ---- Language stats ----
+# Unreal Build Tool files are build scaffolding, not application code.
+# Exclude them so GitHub reports the project as C++ (its actual source language)
+# rather than C# (the build files happen to total more bytes than the C++).
+*.Build.cs  linguist-vendored
+*.Target.cs linguist-vendored

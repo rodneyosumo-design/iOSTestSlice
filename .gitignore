@@ -1,0 +1,35 @@
+# ---- Unreal Engine generated / build output (never commit) ----
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Plugin build output (keep plugin source, drop compiled output)
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+
+# ---- Xcode / Mac project-generation output ----
+# (This output is what was previously committed and made GitHub detect "Shell".
+#  Unreal regenerates it on demand, so it must never be tracked.)
+*.xcodeproj/
+*.xcworkspace/
+build/
+ResponseFiles/
+XcconfigsIOS/
+XcconfigsMac/
+DerivedData/
+
+# ---- OS / editor cruft ----
+.DS_Store
+._*
+.vs/
+.vscode/
+.idea/
+
+# ---- Content policy ----
+# Large, re-downloadable character/MetaHuman/etc. assets are excluded by size.
+# Only the custom Blueprints and Levels are tracked.
+/Content/*
+!/Content/Blueprints/
+!/Content/Levels/
